@@ -1,14 +1,37 @@
 body{
-    background-color: lightblue;
-    text-align: center;
-    font-family: Arial;
+    background-color:#f0f8ff;
+    font-family:Arial;
+    margin:40px;
 }
 
 h1{
-    color: darkblue;
-    margin-top: 100px;
+    color:darkblue;
+    text-align:center;
 }
 
-p{
-    font-size: 20px;
+h2{
+    color:darkred;
+}
+
+p,li{
+    font-size:18px;
+}
+
+form{
+    background-color:white;
+    padding:20px;
+    width:300px;
+    border-radius:10px;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+}
+
+button{
+    background-color:darkblue;
+    color:white;
+    padding:10px;
+    border:none;
 }
